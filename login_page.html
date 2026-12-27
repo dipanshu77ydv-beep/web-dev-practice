@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <style>
+        body{
+            background-color: #b4aeae;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card{
+            background-color: #d5d4d4;
+            border-radius: 12px;
+            padding: 30px;
+            width: 260px;
+        }
+        h2{
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        input{
+            margin-bottom: 5px;
+            padding: 5px;
+            border-radius: 8px;
+            
+            background-color: #d8d8d8;
+        }
+        button{
+            background-color: rgb(49, 117, 242);
+            border-radius: 75px;
+        }
+        button:hover{
+            background-color: rgb(79, 173, 255);
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Login page</h2>
+        <form>
+            <input type="text" placeholder="username">
+            <input type="password" placeholder="password">
+            <button type="submit">Login</button>
+        </form>
+    </div>
+</body>
+</html>
